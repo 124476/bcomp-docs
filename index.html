@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Документация БЭВМ</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">БЭВМ · Документация</a>
+      <div class="header-actions">
+        <button id="menu-toggle" class="menu-toggle" aria-label="Меню">☰</button>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Тема">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="docs-sidebar" class="docs-sidebar" aria-label="Навигация по документации"></aside>
+
+    <main class="docs-content">
+      <h1>Добро пожаловать в документацию БЭВМ</h1>
+      <p>
+        <strong>БЭВМ</strong> (Базовая Электронная Вычислительная Машина) — учебная
+        модель архитектуры ЭВМ, используемая в курсе «Архитектура компьютера».
+        Здесь собраны материалы: устройство машины, система команд,
+        способы адресации, прерывания, ввод-вывод и примеры программ.
+      </p>
+
+      <h2>С чего начать</h2>
+      <ul>
+        <li><a href="architecture.html">Обзор архитектуры</a> — из чего состоит БЭВМ.</li>
+        <li><a href="registers.html">Регистры</a> — аккумулятор, PC, PS и другие.</li>
+        <li><a href="commands.html">Система команд</a> — форматы и список инструкций.</li>
+        <li><a href="programming.html">Программирование</a> — примеры и приёмы.</li>
+      </ul>
+
+      <h2>Соглашения</h2>
+      <p>
+        Числа по умолчанию записываются в <code>шестнадцатеричной</code> системе,
+        адреса — в шестнадцатеричном виде без префикса <code>0x</code>,
+        если не указано иное.
+      </p>
+    </main>
+  </div>
+
+  <script src="js/nav.js" defer></script>
+</body>
+</html>
