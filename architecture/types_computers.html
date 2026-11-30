@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Тактовые генераторы</title>
-  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../../css/main.css">
+  <title>Архитектуры ЭВМ</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/main.css">
 </head>
 <body>
   <header class="site-header">
     <div class="header-inner">
-      <a href="../../index.html" class="logo">БЭВМ · Документация</a>
+      <a href="../index.html" class="logo">БЭВМ · Документация</a>
       <div class="header-actions">
         <button id="menu-toggle" class="menu-toggle" aria-label="Меню">
           <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
@@ -27,16 +27,37 @@
     <aside id="docs-sidebar" class="docs-sidebar" aria-label="Навигация по документации"></aside>
 
     <main class="docs-content">
-      <h1>Тактовые генераторы</h1>
-      <p>Генерируют тактовые импульсы</p>
+      <h1>Архитектуры ЭВМ</h1>
+      <p>
+        Существует два вида архитектур, в чистом виде нигде не используются
+      </p>
+
+      <h2>Гарвардская архитектура</h2>
+      <p>
+        Её основное отличие от архитектуры фон Неймана заключается в том, что команды программы и данные хранятся в физически раздельных областях памяти.
+      </p>
 
       <figure style="margin: 1.5rem 0; text-align: center;">
-        <img src="../../assets/images/taktovy_generators.png" alt="Слайд про тактовые генераторы" style="max-width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+        <img src="../assets/images/garvard.png" alt="Слайд про аналоговые ЭВМ" style="max-width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+      </figure>
+
+
+      <h2>Архитектура фон Неймана</h2>
+      <p>
+        Другое название - Принстонская архитектура
+      </p>
+      
+      <p>
+        Её главная особенность заключается в том, что команды программы и обрабатываемые данные хранятся в общей памяти.
+      </p>
+
+      <figure style="margin: 1.5rem 0; text-align: center;">
+        <img src="../assets/images/pristonskay.png" alt="Слайд про аналоговые ЭВМ" style="max-width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
       </figure>
 
     </main>
   </div>
 
-  <script src="../../js/nav.js" defer></script>
+  <script src="../js/nav.js" defer></script>
 </body>
 </html>
