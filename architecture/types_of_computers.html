@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Виды ЭВМ — БЭВМ</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="logo">БЭВМ · Документация</a>
+      <div class="header-actions">
+        <button id="menu-toggle" class="menu-toggle" aria-label="Меню">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Сменить тему">
+          <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="docs-sidebar" class="docs-sidebar" aria-label="Навигация по документации"></aside>
+
+    <main class="docs-content">
+      <h1>Виды ЭВМ</h1>
+      <p>
+        Вычислительные машины делятся на два основных класса в зависимости от формы представления информации: аналоговые и цифровые.
+      </p>
+
+      <h2>Аналоговые</h2>
+      <p>
+        В аналоговых вычислительных машинах (АВМ) информация представляется в виде непрерывно изменяющихся физических величин (чаще всего — электрического напряжения). 
+        Они эффективны для решения <strong>определенного класса задач</strong>, описываемых системами дифференциальных уравнений.
+      </p>
+
+      <figure style="margin: 1.5rem 0; text-align: center;">
+        <img src="../assets/images/analog-slide.png" alt="Слайд про аналоговые ЭВМ" style="max-width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+      </figure>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; margin: 1.5rem 0;">
+        <div style="background: var(--bg-soft); padding: 1rem; border-radius: 8px; border: 1px solid var(--border); border-left: 4px solid #16a34a;">
+          <strong style="color: #16a34a;">Преимущества:</strong>
+          <ul style="margin-bottom: 0; padding-left: 1.2rem;">
+            <li><strong>Высокое быстродействие</strong> (решение происходит практически мгновенно).</li>
+            <li><strong>Меньшая погрешность</strong> вычислений для своего класса задач.</li>
+            <li>Высокая точность представления данных.</li>
+          </ul>
+        </div>
+        <div style="background: var(--bg-soft); padding: 1rem; border-radius: 8px; border: 1px solid var(--border); border-left: 4px solid #dc2626;">
+          <strong style="color: #dc2626;">Недостатки:</strong>
+          <ul style="margin-bottom: 0; padding-left: 1.2rem;">
+            <li>Достаточно большие габариты устройств.</li>
+            <li>Сложность с точным измерением напряжения.</li>
+            <li>Сложно реализовать логические операции.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="background: var(--bg-soft); border-left: 4px solid var(--accent); padding: 1rem; margin: 1.5rem 0; border-radius: 4px;">
+        <strong>Пример работы:</strong> Сложение высоты самолета моделируется очень просто — физическим сложением амплитуд напряжений от двух разных источников.
+      </div>
+
+
+      <h2>Цифровые</h2>
+      <p>
+        В цифровых вычислительных машинах информация представляется с помощью <strong>только двух дискретных величин — 0 и 1</strong>. 
+        В отличие от аналоговых, здесь сигнал может находиться лишь в двух состояниях (например, «есть напряжение» / «нет напряжения»).
+      </p>
+
+      <figure style="margin: 1.5rem 0; text-align: center;">
+        <img src="../assets/images/bit-slide.png" alt="Слайд про аналоговые ЭВМ" style="max-width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+      </figure>
+
+      <p>
+        Именно цифровая форма используется в современных компьютерах, так как она позволяет легко хранить огромные объемы информации, не теряя её со временем, и удобна для выполнения логических операций.
+      </p>
+    </main>
+  </div>
+
+  <script src="../js/nav.js" defer></script>
+</body>
+</html>
